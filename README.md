@@ -43,7 +43,7 @@ Before starting, make sure both machines meet the minimum requirements below:
 
 ## Part 1: Private Networking Setup (Tailscale)
 
-Run the provided script inside `./Install` on **both** the Wazuh Host and the VPS/Agent node so they can communicate securely over a private mesh IP (`100.x.x.x`) without exposing internal manager ports to the public internet:
+Run the provided script inside [Install](Instal/install.sh) on **both** the Wazuh Host and the VPS/Agent node so they can communicate securely over a private mesh IP (`100.x.x.x`) without exposing internal manager ports to the public internet:
 
 ```bash
 chmod +x ./Install/install.sh
