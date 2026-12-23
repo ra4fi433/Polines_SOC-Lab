@@ -1,0 +1,51 @@
+services:
+  dvwa:
+    image: vulnerables/web-dvwa
+    container_name: dvwa
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+
+  dvwa-cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: dvwa-cloudflared
+    restart: unless-stopped
+    command: tunnel --url http://dvwa:80
+    depends_on:
+      - dvwa
+
+  snort:
+    image: linton/docker-snort
+    container_name: snort
+    network_mode: host
+    restart: unless-stopped
+    volumes:
+      - ./config/snort/local.rules:/etc/snort/rules/local.rules
+      - ./logs/snort:/var/log/snort
+    command: snort -i ${NET_INTERFACE:-eth0} -c /etc/snort/snort.conf -A fast -l /var/log/snort
+
+  suricata:
+    image: jasonish/suricata:latest
+    container_name: suricata
+    network_mode: host
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+      - SYS_NICE
+    restart: unless-stopped
+    volumes:
+      - ./logs/suricata:/var/log/suricata
+    command: -i ${NET_INTERFACE:-eth0}
+
+  zeek:
+    image: zeek/zeek:latest
+    container_name: zeek
+    network_mode: host
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    restart: unless-stopped
+    working_dir: /var/log/zeek
+    volumes:
+      - ./logs/zeek:/var/log/zeek
+    command: zeek -i ${NET_INTERFACE:-eth0}
