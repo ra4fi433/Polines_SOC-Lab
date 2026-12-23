@@ -15,13 +15,13 @@ A lightweight, containerized Security Operations Center (SOC) lab architecture c
 **Dashboard**
 ![Dasboard Overview](sample-img/Wazuh-Dasboard.png)
 **Endpoints**
-[Endpoints](sample-img/Wazuh-Endpoints.png)
+![Endpoints](sample-img/Wazuh-Endpoints.png)
 **Agents**
-[Agent](sample-img/Wazuh-Agent_Endpoints.png)
+![Agent](sample-img/Wazuh-Agent_Endpoints.png)
 **Threat Hunting Dashboard**
-[Threat Hunting-Dashboard](sample-img/Wazuh-Threat_Hunting-Dashboard.png)
+![Threat Hunting-Dashboard](sample-img/Wazuh-Threat_Hunting-Dashboard.png)
 **Threat Hunting Events**
-[Threat Hunting-Events](sample-img/Wazuh-Threat_Hunting-Events.png)
+![Threat Hunting-Events](sample-img/Wazuh-Threat_Hunting-Events.png)
 
 ## System Requirements
 
