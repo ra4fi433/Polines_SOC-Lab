@@ -6,18 +6,21 @@ A lightweight, containerized Security Operations Center (SOC) lab architecture c
 
 ## Architecture Overview
 
+**Topologi**
 ![Topologi](Schema/Skema_SOC-Lab_Rekayasa-Komputer_POLINES.webp)
 ---
 
 ## Sample 
-![Dasboard](sample-img/Wazuh-Dasboard.png)
 
+**Dashboard**
+![Dasboard Overview](sample-img/Wazuh-Dasboard.png)
+**Endpoints**
 [Endpoints](sample-img/Wazuh-Endpoints.png)
-
+**Agents**
 [Agent](sample-img/Wazuh-Agent_Endpoints.png)
-
+**Threat Hunting Dashboard**
 [Threat Hunting-Dashboard](sample-img/Wazuh-Threat_Hunting-Dashboard.png)
-
+**Threat Hunting Events**
 [Threat Hunting-Events](sample-img/Wazuh-Threat_Hunting-Events.png)
 
 ## System Requirements
