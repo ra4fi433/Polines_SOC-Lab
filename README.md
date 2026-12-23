@@ -6,11 +6,11 @@ A lightweight, containerized Security Operations Center (SOC) lab architecture c
 
 ## Architecture Overview
 
-[Topologi](Schema/Skema_SOC-Lab_Rekayasa-Komputer_POLINES.webp)
+![Topologi](Schema/Skema_SOC-Lab_Rekayasa-Komputer_POLINES.webp)
 ---
 
 ## Sample 
-[Dasboard](sample-img/Wazuh-Dasboard.png)
+![Dasboard](sample-img/Wazuh-Dasboard.png)
 
 [Endpoints](sample-img/Wazuh-Endpoints.png)
 
